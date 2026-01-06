@@ -2,6 +2,15 @@
 
 This project is an AI-powered Network Intrusion Detection System (NIDS) developed as part of a virtual internship.
 
+## Dataset Download
+The CIC-IDS2017 dataset file is large and not included in this repository.
+
+Download it from:
+https://www.unb.ca/cic/datasets/ids-2017.html
+
+File used:
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+
 # Project Overview
 The system uses a Random Forest machine learning algorithm to detect malicious network traffic using features extracted from real-world network flow data.
 
